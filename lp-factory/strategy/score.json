@@ -1,0 +1,33 @@
+{
+  "variants": [
+    {
+      "id": "A",
+      "clarity": 4,
+      "specificity": 4,
+      "uniqueness": 3,
+      "credibility": 4,
+      "cta": 3,
+      "total": 18
+    },
+    {
+      "id": "B",
+      "clarity": 5,
+      "specificity": 4,
+      "uniqueness": 4,
+      "credibility": 4,
+      "cta": 4,
+      "total": 21,
+      "selected": true
+    },
+    {
+      "id": "C",
+      "clarity": 3,
+      "specificity": 3,
+      "uniqueness": 3,
+      "credibility": 3,
+      "cta": 3,
+      "total": 15
+    }
+  ],
+  "passingScore": 18
+}
